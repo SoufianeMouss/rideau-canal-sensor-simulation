@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Environment variables (DO NOT COMMIT KEYS!)
+.env
+*.env
+
+# Logs
+*.log
+
+# Python packaging (just in case)
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
